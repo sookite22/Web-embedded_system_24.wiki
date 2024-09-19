@@ -2,3 +2,4 @@
 
 * [01주차_임베디드 시스템 개요](https://github.com/sookite22/Web-embedded_system_24/wiki/01%EC%A3%BC%EC%B0%A8_%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%9C%EC%9A%94)
 * [02주차_라즈베리파이 연결]()
+* [03주차_]()
