@@ -1,4 +1,5 @@
 2024 웹기반임베디드시스템 실습 보고서입니다. 
 
 * [01주차_임베디드 시스템 개요](https://github.com/sookite22/Web-embedded_system_24/wiki/01%EC%A3%BC%EC%B0%A8_%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%9C%EC%9A%94)
-* [02-03주차_라즈베리파이 원격 접속](https://github.com/sookite22/Web-embedded_system_24/wiki/02%E2%80%9003%EC%A3%BC%EC%B0%A8_%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%9B%90%EA%B2%A9-%EC%A0%91%EC%86%8D)
+* [02_라즈베리파이]()
+* [03주차_라즈베리파이 원격 접속]()
