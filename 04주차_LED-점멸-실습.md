@@ -232,6 +232,7 @@ while True:
       else: # 버튼을 누르고 있을 때 LED ON
         led.on()
         print("switch: on")
+```
 
 ### 결과 확인
 https://github.com/user-attachments/assets/1bad7fd1-4137-44d5-aead-f1fd3d092bb3
