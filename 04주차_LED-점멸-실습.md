@@ -100,17 +100,31 @@ sudo raspi-config
 
 2. smbus, spidev, pySerial 라이브러리로 통신 구현이 가능하다. 
 
-### 2.5.1 예제 코드
+### 2.5.1. 예제 코드
 1. I2C 예제 (온도 센서 읽기):
 ```python
+import smbus
+bus = smbus.SMBus(1)
+address = 0x48
+temp = bus.read_byte_data(address, 0)
+print(f"Temperature: {temp}ºC)
 ```
 
 2. SPI 예제 (ADC 값 읽기):
 ```python
+import spidev
+spi = spidev.SpiDev()
+spi.open(0, 0)
+adc_value = spi.xfer2([1, (0) << 4, 0])
+print(adc_value)
 ```
 
 3. UART 예제 (GPS 모듈 데이터 읽기):
 ```python
+import serial
+ser = serial.Serial('/dev/ttyAMA0', 9600)
+data = ser.readline()
+print(data)
 ```
 
 
