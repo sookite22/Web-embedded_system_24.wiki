@@ -20,7 +20,7 @@
 > 전자 회로와의 상호작용을 위한 범용 핀으로, 디지털 신호를 입력 받거나 출력할 수 있다.
 >> GPIO는 Raspberry Pi의 가장 중요한 기능 중 하나로, 하드웨어와 소프트웨어의 상호작용을 쉽게 구현하고 다양한 프로젝트에서 활용 가능하다.
 
-![스크린샷 2024-09-30 151913](https://github.com/user-attachments/assets/3b34b989-c22d-409f-84e5-9b3afd014c9b)
+![스크린샷 2024-09-30 155119](https://github.com/user-attachments/assets/6943db0b-7ae3-49dd-ba9a-c77b08496ad0)
 
 * Physical Pin Numbering: 실제 보드에서의 핀 번호
 * BCM Numbering: Broadcom SoC에서 정의된 핀 번호
