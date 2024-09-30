@@ -11,7 +11,9 @@
 * 전기전자
 * 리눅스 명령어
 * 실습
-  * LED 켜기
+  * LED on/off
+  * 풀업(Pull-up)
+  * 풀다운(Pull-down)
 * 후기
 
 # 1. GPIO(General Purpose Input/Output)란?
@@ -142,7 +144,7 @@ print(data)
 
 
 # 실습
-## LED 켰다 끄기
+## 1. LED on/off
 ### 회로 연결
 ![스크린샷 2024-09-30 234340](https://github.com/user-attachments/assets/80d6dd09-9b46-4ab5-9d10-8531778028be)
 
@@ -152,6 +154,7 @@ from gpiozero import LED
 
 led = LED(12) # LED 핀 OUTPUT 지정: GPIO 12
 
+# 무한반복
 while True:
     number_input=int(input("Enter 0 or 1: ")) # 코드 실행 시 Enter 0 or 1: 출력
     
@@ -170,6 +173,70 @@ while True:
 
 0과 1 입력을 통해 LED가 제어되는 것을 확인할 수 있다. 
 
+## 2. 풀업(Pull-up)
+
+### 회로 연결
+![스크린샷 2024-09-30 235314](https://github.com/user-attachments/assets/06ec113d-0976-4a0c-91db-47c3611bc8cc)
+
+### 코드 작성
+```
+from gpiozero import LED
+from gpiozero import Button
+from time import sleep
+
+led = LED(21) # LED 핀 OUTPUT 지정: GPIO 21
+switch = Button(20) # 스위치 핀 INPUT 지정: GPIO 20
+pullup = LED(16) # 풀업 핀 OUTPUT 지정: GPIO 16
+
+# 무한반복
+while True:
+    pullup.on() # 풀업 '1' 상태 유지
+    sleep(0.5) # 0.5초 딜레이
+    
+    if switch.is_pressed: # 스위치를 누르고 있으면 LED ON
+        led.on()
+        print("switch: on")
+    else: # 스위치에서 손을 떼면 LED OFF
+        led.off()
+        print("switch: off")
+```
+
+### 결과 확인
+https://github.com/user-attachments/assets/d09b70f5-045b-499c-a030-adc7847a4656
+
+스위치를 누르면 LED가 on, 스위치에서 손을 떼면 off 되는 것을 확인할 수 있다. 
+
+## 3. 풀다운(Pull-down)
+
+### 회로 연결
+![스크린샷 2024-09-30 235336](https://github.com/user-attachments/assets/01e286aa-1230-4a83-944c-602ea6e2d223)
+
+### 코드 작성
+```
+from gpiozero import LED
+from gpiozero import Button
+from time import sleep
+
+led = LED(21) # LED 핀 OUTPUT 지정: GPIO 21
+switch = Button(20) # 스위치 핀 INPUT 지정: GPIO 20
+pulldown = LED(16) # 풀다운 핀 OUTPUT 지정: GPIO 16
+
+# 무한반복
+while True: 
+    pulldown.off() # 풀다운 '0' 유지
+    sleep(0.5) # 0.5초 딜레이
+
+    if switch.is_pressed: # 버튼을 누르지 않을 시 LED OFF
+        led.off()
+        print("switch: off")
+      else: # 버튼을 누르고 있을 때 LED ON
+        led.on()
+        print("switch: on")
+
+### 결과 확인
+https://github.com/user-attachments/assets/1bad7fd1-4137-44d5-aead-f1fd3d092bb3
+
+스위치를 누르고 있으면 on, 누르지 않으면 off 되는 것을 확인할 수 있다. 
 
 # 후기
 
