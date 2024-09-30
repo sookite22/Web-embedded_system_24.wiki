@@ -141,7 +141,34 @@ print(data)
 # 4. 전기전자
 
 
+# 실습
+## LED 켰다 끄기
+### 회로 연결
+![스크린샷 2024-09-30 234340](https://github.com/user-attachments/assets/80d6dd09-9b46-4ab5-9d10-8531778028be)
 
+### 코드 작성
+```
+from gpiozero import LED
+
+led = LED(12)
+
+while True:
+    number_input=int(input("Enter 0 or 1: "))
+    
+    if number_input == 1:
+        led.on()
+        print('P1 on -> led1 on')
+    if number_input == 0:
+        led.off()
+        print('P1 off -> led1 off')
+```
+
+### 결과 확인
+![스크린샷 2024-09-30 234608](https://github.com/user-attachments/assets/4af8283a-f36d-4276-b2ab-bc12b2fe83fb)
+
+![KakaoTalk_20240930_234706100](https://github.com/user-attachments/assets/0e0913a0-7275-4cb0-a2be-916592604257)
+
+0과 1 입력을 통해 LED가 제어되는 것을 확인할 수 있다. 
 
 
 # 후기
