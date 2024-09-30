@@ -5,6 +5,8 @@
   * SPI(Serial Peripheral Interface)
   * UART(Universal Asynchronous Receiver-Transmitter)
   * 통신 프로토콜 비교
+  * 라즈베리파이에서 I2C, SPI, UART 활성화하기
+    * 예제 코드
 * 전기전자
 * 리눅스 명령어
 * 실습
@@ -38,6 +40,8 @@
 라즈베리파이에서 지원하는 직렬 통신 프로토콜들을 알아보자. 이들은 외부 센서, 디스플레이, 마이크로컨트롤러와 같은 장치와 통신할 때 사용된다. 
 
 ## 2.1. I2C(Inter-Integrated Circuit)
+![스크린샷 2024-09-30 153123](https://github.com/user-attachments/assets/8d6d68be-f45b-44a3-a5e4-39647ed19204)
+
 특징: 마스터-슬레이브 방식의 양방향 통신
 핀이 적음: 두 개의 라인으로 여러 장치를 연결 (SDA: 데이터, SCL: 클럭)
 속도: 기본 속도는 100kHz, 최대 3.4MHz
@@ -47,7 +51,11 @@ I2C 통신 구조
 마스터: 클럭을 제공하고 데이터를 요청하거나 전송
 슬레이브: 요청에 따라 데이터를 제공하거나 수신
 
+> 온도 센서, 압력 센서, 액정 디스플레이 등에 활용 가능하다. 
+
 ## 2.2. SPI(Serial Peripheral Interface)
+![스크린샷 2024-09-30 153051](https://github.com/user-attachments/assets/e5287094-cacb-4a15-bbdf-2b45c82d48f0)
+
 특징: 마스터-슬레이브 방식의 동기식 통신
 빠른 속도: MHz 단위의 빠른 데이터 전송 (최대 10MHz 이상)
 다중 장치 연결: 각각의 슬레이브는 CS(Chip Select) 핀을 통해 선택됨
@@ -59,7 +67,11 @@ CS (Chip Select): 슬레이브 장치를 선택
 SPI 활용 예시
 고해상도 디스플레이, SD 카드, DAC(디지털-아날로그 변환기)
 
+> 고속 디스플레이, 데이터 로깅 장치 등에 활용 가능하다. 
+
 ## 2.3. UART(Universal Asynchronous Receiver-Transmitter)
+![스크린샷 2024-09-30 153148](https://github.com/user-attachments/assets/046a2d81-4896-4ac3-9a62-0828494216bb)
+
 특징: 비동기식 직렬 통신
 단일 장치 간 통신: 두 장치 간의 직렬 통신, 마스터-슬레이브 개념 없음
 핀이 적음: TX(전송), RX(수신) 두 개의 핀만 사용
@@ -69,6 +81,8 @@ UART 통신 구조
 TX (Transmit): 데이터를 전송하는 핀
 RX (Receive): 데이터를 수신하는 핀
 
+> 블루투스 모듈, GPS, 시리얼 통신 장치 등에 활용 가능하다. 
+
 ## 2.4. 통신 프로토콜 비교
 속도: SPI > I2C > UART
 복잡성: SPI가 가장 복잡, I2C는 간단한 주소 체계, UART는 점대점 간 통신
@@ -77,6 +91,27 @@ RX (Receive): 데이터를 수신하는 핀
 
 ![image](https://github.com/user-attachments/assets/0804b6e1-7a0f-447f-98ee-1d5a9f688f98)
 
+## 2.5. 라즈베리파이에서 I2C, SPI, UART 활성화하기
+1. raspi-config에서 통신 프로토콜을 활성화가 가능하다. 
+
+```bash
+sudo raspi-config
+```
+
+2. smbus, spidev, pySerial 라이브러리로 통신 구현이 가능하다. 
+
+### 2.5.1 예제 코드
+1. I2C 예제 (온도 센서 읽기):
+```python
+```
+
+2. SPI 예제 (ADC 값 읽기):
+```python
+```
+
+3. UART 예제 (GPS 모듈 데이터 읽기):
+```python
+```
 
 
 
