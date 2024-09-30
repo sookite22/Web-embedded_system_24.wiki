@@ -7,6 +7,7 @@
   * 통신 프로토콜 비교
   * 라즈베리파이에서 I2C, SPI, UART 활성화하기
     * 예제 코드
+* PCIe(Peripheral Component Interconnect Express)
 * 전기전자
 * 리눅스 명령어
 * 실습
@@ -126,6 +127,19 @@ ser = serial.Serial('/dev/ttyAMA0', 9600)
 data = ser.readline()
 print(data)
 ```
+
+# 3. PCIe(Peripheral Component Interconnect Express)란?
+> 고속 데이터 전송을 위한 직렬 통신 인터페이스로, 컴퓨터와 외부 하드웨어 장치 간의 연결을 가능하게 해준다. 
+>> 고성능 그래픽 카드, NVMe SSD, 네트워크 카드 등 다양한 장치 연결에 사용된다. 
+
+## 3.1. 라즈베리파이에서의 PCIe
+> Raspberry Pi 4 및 그 이상의 모델에서 PCIe 레인을 제공한다. 기본적으로는 USB 포트로 활용되지만, 특정 보드에서는 PCIe 슬롯으로 전환 가능하다. 
+
+* Raspberry Pi Compute Module 4 (CM4):
+풀 사이즈 라즈베리파이에서 직접 PCIe 슬롯 제공은 없지만 CM4에서 PCIe를 지원, PCIe 2.0 x1 레인 사용 가능(단일 레인, 최대 5Gbps)
+
+# 4. 전기전자
+
 
 
 
