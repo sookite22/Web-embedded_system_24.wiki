@@ -150,15 +150,15 @@ print(data)
 ```
 from gpiozero import LED
 
-led = LED(12)
+led = LED(12) # LED 핀 OUTPUT 지정: GPIO 12
 
 while True:
-    number_input=int(input("Enter 0 or 1: "))
+    number_input=int(input("Enter 0 or 1: ")) # 코드 실행 시 Enter 0 or 1: 출력
     
-    if number_input == 1:
+    if number_input == 1: # 1 입력 시 LED ON
         led.on()
         print('P1 on -> led1 on')
-    if number_input == 0:
+    if number_input == 0: # 0 입력 시 LED OFF
         led.off()
         print('P1 off -> led1 off')
 ```
