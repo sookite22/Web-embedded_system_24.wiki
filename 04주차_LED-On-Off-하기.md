@@ -11,7 +11,7 @@
 * 전기전자
 * 리눅스 명령어
 * 실습
-  * LED on/off
+  * LED On/Off 
   * 풀업(Pull-up)
   * 풀다운(Pull-down)
 * 후기
@@ -144,7 +144,7 @@ print(data)
 
 
 # 실습
-## 1. LED on/off
+## 1. LED On/Off
 ### 회로 연결
 ![스크린샷 2024-09-30 234340](https://github.com/user-attachments/assets/80d6dd09-9b46-4ab5-9d10-8531778028be)
 
