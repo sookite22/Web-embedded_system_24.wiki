@@ -3,4 +3,4 @@
 * [01주차_임베디드 시스템 개요](https://github.com/sookite22/Web-embedded_system_24/wiki/01%EC%A3%BC%EC%B0%A8_%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B0%9C%EC%9A%94)
 * [02주차_라즈베리파이 개요](https://github.com/sookite22/Web-embedded_system_24/wiki/02%EC%A3%BC%EC%B0%A8_%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EA%B0%9C%EC%9A%94)
 * [03주차_라즈베리파이 원격 접속하기](https://github.com/sookite22/Web-embedded_system_24/wiki/03%EC%A3%BC%EC%B0%A8_%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%9B%90%EA%B2%A9-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
-* [04주차_LED On/Off 하기]()
+* [04주차_LED 제어](https://github.com/sookite22/Web-embedded_system_24/wiki/04%EC%A3%BC%EC%B0%A8_LED-%EC%A0%9C%EC%96%B4)
