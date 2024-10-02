@@ -11,9 +11,11 @@
 * 전기전자
   * 옴의 법칙
   * 아날로그 신호와 디지털 신호
-  * PWM(Pulse Width Modulation)
+    * PWM(Pulse Width Modulation)
+    * ADC(Analog-to-Digital Converter)
 * 리눅스 명령어
 * 실습
+  * Thonny IDE 인터페이스
   * LED On/Off 
   * 풀업(Pull-up)
   * 풀다운(Pull-down)
@@ -161,26 +163,35 @@ print(data)
 ## 4.2. 아날로그 신호와 디지털 신호
 > 전자 신호는 전자기기나 전기 회로에서 전달되는 신호로, 정보를 나타낸다. 
 
-### 아날로그 신호
+#### 아날로그 신호
 ![istockphoto-1305253523-170667a(1)](https://github.com/user-attachments/assets/37da9923-d6d5-47c7-baa3-05f4ac7cef37)
 
 > 시간에 따라 연속적으로 변화하는 값으로 표현되는 신호이다. 
 >> 소리나 음악, 온도계 등 실제 환경에서 얻은 데이터를 처리하는데 주로 사용된다. 
 
-### 디지털 신호
+#### 디지털 신호
 ![istockphoto-1305253523-170667a((2)](https://github.com/user-attachments/assets/5bf24b8e-88fa-4199-8645-a406538f5da1)
 
 > 시간에 따라 일정한 간격으로 변화하는 이산적인 값으로 표현되는 신호이다. 0과 1로 구성된 비트(bit) 형태로 정보를 전달한다. 
 >> 컴퓨터, 휴대폰 등의 데이터를 처리하는데 사용된다. 
 
-## 4.3. PWM
+### 4.2.1. PWM(Pulse Width Modulation)
 ![KakaoTalk_20241002_144357730](https://github.com/user-attachments/assets/0bea1488-5597-49fc-a550-9a456c7dbe00)
 
-> 펄스의 폭을 조절하는 제어 방법이다. 일정한 주기(cycle) 동안 On/Off를 반복하며 On이 되어있는 시간(Duty Cycle)을 조절하여 원하는 출력을 조절할 수 있다. 이를 통해 디지털 값을 아날로그 값처럼 변환하여 사용 가능하다. 
+> 펄스의 폭을 조절하는 제어 방법이다. 일정한 주기(cycle) 동안 On/Off를 반복하며 On이 되어있는 시간(Duty Cycle)을 조절하여 원하는 출력을 조절할 수 있다. 이를 통해 디지털 값을 아날로그 값처럼 사용 가능하다. 
 >> 주로 LED의 밝기나 모터의 출력을 조절할 때 사용된다. 
 
+### 4.2.2. ADC(Analog-to-Digital Converter)
+
 # 실습
-## 1. LED On/Off
+## 1. Thoony IDE
+> 초보자를 위해 설계된 파이썬용 통합 개발 환경이다. 직관적인 인터페이스와 명확한 메뉴 및 아이콘으로 구성되어 있어 쉽게 기능을 활용할 수 있다. 
+
+![스크린샷 2024-10-02 145958](https://github.com/user-attachments/assets/a7118890-2db7-4931-85ee-b8b2c261ef21)
+
+* 라즈베리파이 OS는 자체적으로 Thonny가 설치되어있다. 
+
+## 2. LED On/Off
 ### 회로 연결
 ![스크린샷 2024-09-30 234340](https://github.com/user-attachments/assets/80d6dd09-9b46-4ab5-9d10-8531778028be)
 
@@ -209,7 +220,7 @@ while True:
 
 0과 1 입력을 통해 LED가 제어되는 것을 확인할 수 있다. 
 
-## 2. 풀업(Pull-up)
+## 3. 풀업(Pull-up)
 
 ### 회로 연결
 ![스크린샷 2024-09-30 235314](https://github.com/user-attachments/assets/06ec113d-0976-4a0c-91db-47c3611bc8cc)
@@ -242,7 +253,7 @@ https://github.com/user-attachments/assets/d09b70f5-045b-499c-a030-adc7847a4656
 
 스위치를 누르면 LED가 on, 스위치에서 손을 떼면 off 되는 것을 확인할 수 있다. 
 
-## 3. 풀다운(Pull-down)
+## 4. 풀다운(Pull-down)
 
 ### 회로 연결
 ![스크린샷 2024-09-30 235336](https://github.com/user-attachments/assets/01e286aa-1230-4a83-944c-602ea6e2d223)
