@@ -81,50 +81,9 @@
 ## 2.4. 통신 프로토콜 비교
 * 속도: SPI > I2C > UART
 * 복잡성: SPI가 가장 복잡, I2C는 간단한 주소 체계, UART는 점대점 간 통신
-* 필요한 핀 목차
-* GPIO(General Purpose Input/Output)
-* 라즈베리파이의 통신 프로토콜
-  * I2C(Inter-Integrated Circuit)
-  * SPI(Serial Peripheral Interface)
-  * UART(Universal Asynchronous Receiver-Transmitter)
-  * 통신 프로토콜 비교
-  * 라즈베리파이에서 I2C, SPI, UART 활성화하기
-    * 예제 코드
-* PCIe(Peripheral Component Interconnect Express)
-* 전기전자
-  * 옴의 법칙
-  * 아날로그 신호와 디지털 신호
-    * PWM(Pulse Width Modulation)
-    * ADC(Analog-to-Digital Converter)
-* 실습
-  * Thonny IDE 인터페이스
-  * LED On/Off 
-  * 풀업(Pull-up)
-  * 풀다운(Pull-down)
-* 후기
+* 필요한 핀 
 
-# 1. GPIO(General Purpose Input/Output)란?
-라즈베리파이는 다양한 모델이 있으며, 모두 GPIO 핀을 포함한다. 
 
-> 전자 회로와의 상호작용을 위한 _범용 핀_ 으로, 디지털 신호를 입력 받거나 출력할 수 있다.
->> GPIO는 Raspberry Pi의 가장 중요한 기능 중 하나로, 하드웨어와 소프트웨어의 상호작용을 쉽게 구현하고 다양한 프로젝트에서 활용 가능하다.
-
-![스크린샷 2024-09-30 155119](https://github.com/user-attachments/assets/6943db0b-7ae3-49dd-ba9a-c77b08496ad0)
-
-* Physical Pin Numbering: 실제 보드에서의 핀 번호
-* BCM Numbering: Broadcom SoC에서 정의된 핀 번호
-* 3.3V 핀과 5V 핀: 전원 공급
-* GND 핀: 접지
-* GPIO 핀: 데이터 입력/출력 제어
-
-### 주요 기능
-1. 입력: 스위치 등 외부 장치로부터 신호 수신
-2. 출력: LED 같은 외부 장치에 신호를 전송하여 제어
-3. PWM: 모터와 같은 장치의 속도 및 위치 제어
-4. I2C, SPI, UART: 통신 프로토콜을 사용한 외부 장치와의 데이터 교환
-
-### 제어 방식
-주로 RPi.GPIO 라이브러리로 Python을 사용하며 C/C++, Scratch, Node.js 등 기타 언어도 사용 가능하다. 
 
 # 2. 라즈베리파이의 통신 프로토콜
 라즈베리파이에서 지원하는 직렬 통신 프로토콜들을 알아보자. 이들은 외부 센서, 디스플레이, 마이크로컨트롤러와 같은 장치와 통신할 때 사용된다. 
