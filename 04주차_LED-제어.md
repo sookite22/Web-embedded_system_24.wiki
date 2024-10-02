@@ -81,48 +81,6 @@
 ## 2.4. 통신 프로토콜 비교
 * 속도: SPI > I2C > UART
 * 복잡성: SPI가 가장 복잡, I2C는 간단한 주소 체계, UART는 점대점 간 통신
-* 필요한 핀 
-
-
-
-# 2. 라즈베리파이의 통신 프로토콜
-라즈베리파이에서 지원하는 직렬 통신 프로토콜들을 알아보자. 이들은 외부 센서, 디스플레이, 마이크로컨트롤러와 같은 장치와 통신할 때 사용된다. 
-
-## 2.1. I2C(Inter-Integrated Circuit)
-![스크린샷 2024-09-30 153123](https://github.com/user-attachments/assets/8d6d68be-f45b-44a3-a5e4-39647ed19204)
-
-> 마스터-슬레이브 방식의 __양방향 통신__ 이다. _두 개의 라인_ 으로 여러 장치를 연결(SDA: 데이터, SCL: 클럭)한다. 기본 속도는 100kHz, 최대 3.4MHz이며, 각 슬레이브 장치는 고유한 주소를 가진다. 
->> 온도 센서, 압력 센서, RTC(Real Time Clock), LCD 디스플레이 등에 활용 가능하다. 
-
-#### 통신 구조
-* __마스터:__ 클럭을 제공하고 데이터를 요청하거나 전송한다. 
-* __슬레이브:__ 요청에 따라 데이터를 제공하거나 수신한다. 
-
-## 2.2. SPI(Serial Peripheral Interface)
-![스크린샷 2024-09-30 153051](https://github.com/user-attachments/assets/e5287094-cacb-4a15-bbdf-2b45c82d48f0)
-
-> 마스터-슬레이브 방식의 __동기식 통신__ 이다. MHz 단위의 빠른 데이터 전송(최대 10MHz 이상)이 가능하다. 각각의 슬레이브는 CS(Chip Select) 핀을 통해 선택된다. 
->> 고해상도 디스플레이, SD 카드, DAC(디지털-아날로그 변환기), 데이터 로깅 장치 등에 활용 가능하다. 
-
-#### 주요 핀
-* __MOSI(Master Out Slave In):__ 마스터에서 슬레이브로 데이터 전송
-* __MISO(Master In Slave Out):__ 슬레이브에서 마스터로 데이터 전송
-* __SCK(Serial Clock):__ 마스터가 제공하는 클럭 신호
-* __CS(Chip Select):__ 슬레이브 장치 선택
-
-## 2.3. UART(Universal Asynchronous Receiver-Transmitter)
-![스크린샷 2024-09-30 153148](https://github.com/user-attachments/assets/046a2d81-4896-4ac3-9a62-0828494216bb)
-
-> __비동기식 직렬 통신__ 이다. 두 단일 장치 간의 직렬 통신을 하며, 마스터-슬레이브 개념은 없다. TX(전송)와 RX(수신) 두 개의 핀만 사용하며, 전송 속도(baud rate)는 양쪽에서 동일하게 설정해야 한다. 
->> 시리얼 콘솔, GPS 모듈, 블루투스 모듈 등에 활용 가능하다. 
-
-#### UART 통신 구조
-* __TX(Transmit):__ 데이터를 전송하는 핀
-* __RX(Receive):__ 데이터를 수신하는 핀
-
-## 2.4. 통신 프로토콜 비교
-* 속도: SPI > I2C > UART
-* 복잡성: SPI가 가장 복잡, I2C는 간단한 주소 체계, UART는 점대점 간 통신
 * 필요한 핀: SPI(4개 이상) > I2C(2개) > UART(2개)
 * 장치 수: I2C는 여러 슬레이브 가능, SPI는 여러 슬레이브 가능, UART는 1:1 통신
 
