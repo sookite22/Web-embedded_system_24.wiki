@@ -13,7 +13,6 @@
   * 아날로그 신호와 디지털 신호
     * PWM(Pulse Width Modulation)
     * ADC(Analog-to-Digital Converter)
-* 리눅스 명령어
 * 실습
   * Thonny IDE 인터페이스
   * LED On/Off 
@@ -183,15 +182,15 @@ print(data)
 
 ### 4.2.2. ADC(Analog-to-Digital Converter)
 
-# 실습
-## 1. Thoony IDE
+# 5. 실습
+## 5.1. Thoony IDE
 > 초보자를 위해 설계된 파이썬용 통합 개발 환경이다. 직관적인 인터페이스와 명확한 메뉴 및 아이콘으로 구성되어 있어 쉽게 기능을 활용할 수 있다. 
 
 ![스크린샷 2024-10-02 150107](https://github.com/user-attachments/assets/869d1b0c-74a2-4e54-856b-11063b66a15b)
 
 * 라즈베리파이 OS는 자체적으로 Thonny가 설치되어있다. 
 
-## 2. LED On/Off
+## 5.2. LED On/Off
 ### 회로 연결
 ![스크린샷 2024-09-30 234340](https://github.com/user-attachments/assets/80d6dd09-9b46-4ab5-9d10-8531778028be)
 
@@ -220,7 +219,7 @@ while True:
 
 0과 1 입력을 통해 LED가 제어되는 것을 확인할 수 있다. 
 
-## 3. 풀업(Pull-up)
+## 5.3. 풀업(Pull-up)
 
 ### 회로 연결
 ![스크린샷 2024-09-30 235314](https://github.com/user-attachments/assets/06ec113d-0976-4a0c-91db-47c3611bc8cc)
@@ -253,7 +252,7 @@ https://github.com/user-attachments/assets/d09b70f5-045b-499c-a030-adc7847a4656
 
 스위치를 누르면 LED가 on, 스위치에서 손을 떼면 off 되는 것을 확인할 수 있다. 
 
-## 4. 풀다운(Pull-down)
+## 5.4. 풀다운(Pull-down)
 
 ### 회로 연결
 ![스크린샷 2024-09-30 235336](https://github.com/user-attachments/assets/01e286aa-1230-4a83-944c-602ea6e2d223)
@@ -286,6 +285,6 @@ https://github.com/user-attachments/assets/1bad7fd1-4137-44d5-aead-f1fd3d092bb3
 
 스위치를 누르고 있으면 on, 누르지 않으면 off 되는 것을 확인할 수 있다. 
 
-# 후기
-
+# 6. 후기
+ 
 
