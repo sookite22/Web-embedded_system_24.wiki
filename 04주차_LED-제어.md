@@ -174,7 +174,7 @@ print(data)
 >> 컴퓨터, 휴대폰 등의 데이터를 처리하는데 사용된다. 
 
 ## 4.3. PWM
-![KakaoTalk_20241002_144019884](https://github.com/user-attachments/assets/3054d9b7-d59c-44f1-b3ef-1a0f2d4fe894)
+![KakaoTalk_20241002_144357730](https://github.com/user-attachments/assets/0bea1488-5597-49fc-a550-9a456c7dbe00)
 
 > 펄스의 폭을 조절하는 제어 방법이다. 일정한 주기(cycle) 동안 On/Off를 반복하며 On이 되어있는 시간(Duty Cycle)을 조절하여 원하는 출력을 조절할 수 있다. 이를 통해 디지털 값을 아날로그 값처럼 변환하여 사용 가능하다. 
 >> 주로 LED의 밝기나 모터의 출력을 조절할 때 사용된다. 
