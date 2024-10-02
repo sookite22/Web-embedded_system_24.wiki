@@ -187,7 +187,7 @@ print(data)
 ## 1. Thoony IDE
 > 초보자를 위해 설계된 파이썬용 통합 개발 환경이다. 직관적인 인터페이스와 명확한 메뉴 및 아이콘으로 구성되어 있어 쉽게 기능을 활용할 수 있다. 
 
-![스크린샷 2024-10-02 145958](https://github.com/user-attachments/assets/a7118890-2db7-4931-85ee-b8b2c261ef21)
+![스크린샷 2024-10-02 150107](https://github.com/user-attachments/assets/869d1b0c-74a2-4e54-856b-11063b66a15b)
 
 * 라즈베리파이 OS는 자체적으로 Thonny가 설치되어있다. 
 
