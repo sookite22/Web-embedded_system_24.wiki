@@ -9,6 +9,9 @@
     * 예제 코드
 * PCIe(Peripheral Component Interconnect Express)
 * 전기전자
+  * 옴의 법칙
+  * 디지털 신호와 아날로그 신호
+  * PWM(Pulse Width Modulation)
 * 리눅스 명령어
 * 실습
   * LED On/Off 
@@ -141,6 +144,13 @@ print(data)
 풀 사이즈 라즈베리파이에서 직접 PCIe 슬롯 제공은 없지만 CM4에서 PCIe를 지원, PCIe 2.0 x1 레인 사용 가능(단일 레인, 최대 5Gbps)
 
 # 4. 전기전자
+## 4.1. 옴의 법칙
+
+
+## 4.2. 디지털 신호와 아날로그 신호
+
+
+## 4.3. PWM
 
 
 # 실습
