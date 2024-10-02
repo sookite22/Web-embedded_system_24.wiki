@@ -1,5 +1,5 @@
 # 목차
-* GPIO
+* GPIO(General Purpose Input/Output)
 * 라즈베리파이의 통신 프로토콜
   * I2C(Inter-Integrated Circuit)
   * SPI(Serial Peripheral Interface)
