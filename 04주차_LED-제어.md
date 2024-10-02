@@ -181,6 +181,8 @@ print(data)
 >> 주로 LED의 밝기나 모터의 출력을 조절할 때 사용된다. 
 
 ### 4.2.2. ADC(Analog-to-Digital Converter)
+(아두이노가 유일하게 라즈베리파이에 없는거 갖고 있음. ADC(아날로그 신호를 디지털로 바꿔줌)를 갖고 있음. )
+
 
 # 5. 실습
 ## 5.1. Thoony IDE
