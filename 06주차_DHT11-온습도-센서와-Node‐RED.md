@@ -93,8 +93,6 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 
 
 
-
-
 ## 3.2. Node-RED 기초
 1. Node-RED 설치 후, 프롬포트 창에 _'node-red'_ 입력 -> "Started flows"가 나타나면 성공이다.
 2. Server now running at http://localhost:1880/ 를 통해 Node-RED 환경에 들어갈 수 있다. 
@@ -157,6 +155,9 @@ __chart__ - 그래프 출력 노드
 
 #### 결과 확인
 ![스크린샷 2024-10-14 170609](https://github.com/user-attachments/assets/1c2b6d1b-6beb-4c12-a09d-ef093c20f958)
+
+## 3.3. 라즈베리파이5와 Node-RED 연동하기
+
 
 # 4. 후기
  
