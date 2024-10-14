@@ -107,8 +107,8 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 ![스크린샷 2024-10-14 164014](https://github.com/user-attachments/assets/8ee87331-e8d7-4315-b810-afb4cdb09f2b)
 
 ### 3.2.2. 실습2
-1. 대쉬보드 설치
-노드 실행 환경에서도 대시보드를 따로 설치할 수 있다. 
+#### 1. 대쉬보드 설치
+노드 실행 환경에서 대쉬보드를 따로 설치할 수 있다. 
 
 * _팔렛트 관리 > 설치 가능한 노드 > "dashboard" 검색_
 
@@ -116,6 +116,30 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 ![스크린샷 2024-06-24 162427](https://github.com/sookite22/SmartDivice_24/assets/162407612/50c95b79-34d3-4c6f-8129-776e2d7a35de)
 ![스크린샷 2024-06-24 162521](https://github.com/sookite22/SmartDivice_24/assets/162407612/767ba2e7-52d3-40b2-bc92-6f718993ebdc)
 
+그럼 다음과 같은 대쉬보드를 사용할 수 있게 된다.
+ 
+![스크린샷 2024-10-14 164412](https://github.com/user-attachments/assets/04b41379-899a-4b2c-af33-0c4d53f7fc25)
+
+#### 2. 슬라이터 바 입력에 따른 게이지 출력
+![스크린샷 2024-10-14 165637](https://github.com/user-attachments/assets/0b488079-b65e-4c0d-b08e-3e7892eedcc7)
+
+* slider - 슬라이더 바 입력 노드
+
+![스크린샷 2024-10-14 164743](https://github.com/user-attachments/assets/f85655a9-ed21-4efa-821c-7b02d04942f8)
+
+* 0부터 10까지 1씩 증가
+
+* gauge - 게이지 출력 노드. 결과를 웹 브라우저를 통해 보여준다. 
+
+![스크린샷 2024-10-14 164917](https://github.com/user-attachments/assets/f15cb8c3-2252-4a64-a8a5-aad648412bba)
+
+* 0부터 10까지 색으로 표시
+
+![스크린샷 2024-10-14 165818](https://github.com/user-attachments/assets/cad4d2fe-7b22-4d9d-ab3c-66e097c28f58)
+
+* Dashboard > 
+![스크린샷 2024-10-14 165904](https://github.com/user-attachments/assets/a83232f9-c66e-4668-9e94-256f4974ecda)
+![스크린샷 2024-10-14 165920](https://github.com/user-attachments/assets/a3ab0b93-b1b5-4b2e-b7d6-b8fd1d8bbe24)
 
 
 
