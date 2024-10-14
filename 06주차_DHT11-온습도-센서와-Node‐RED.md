@@ -1,6 +1,7 @@
 # 목차
 * DHT11 온습도 센서
 * Node-RED
+  * Node-RED 구성 요소
 * 실습
   * 
 * 후기
@@ -53,7 +54,7 @@ Node-RED는 Node.js로 작성되어 있어, _Node.js 생태계의 패키지_ 를
 * __API 통합:__ 여러 웹 서비스 API를 연결하여 데이터 통합
 * __자동화 작업:__ 주기적인 작업 자동화 및 워크플로우 관리
 
-## 1.1. Node-RED 구성 요소
+## 2.1. Node-RED 구성 요소
 ![스크린샷 2024-06-24 173904](https://github.com/sookite22/SmartDivice_24/assets/162407612/922e17f7-e9dc-47ef-9b2a-dee397814637)
 
 1. __노드(Nodes):__
