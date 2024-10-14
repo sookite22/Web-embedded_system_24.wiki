@@ -91,7 +91,7 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 
 준비가 끝났다면 간단한 실습을 진행해보자. 
 
-### 3.2.1. 기초 실습
+### 3.2.1. 기초
 ![스크린샷 2024-10-14 163903](https://github.com/user-attachments/assets/8461a66b-dab7-428e-9354-67612ced752f)
 
 * inject - 주입하다
@@ -106,7 +106,7 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 
 ![스크린샷 2024-10-14 164014](https://github.com/user-attachments/assets/8ee87331-e8d7-4315-b810-afb4cdb09f2b)
 
-### 3.2.2. 실습2
+### 3.2.2. 기초 실습
 #### 1. 대쉬보드 설치
 노드 실행 환경에서 대쉬보드를 따로 설치할 수 있다. 
 
@@ -120,7 +120,7 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
  
 ![스크린샷 2024-10-14 164412](https://github.com/user-attachments/assets/04b41379-899a-4b2c-af33-0c4d53f7fc25)
 
-#### 2. 슬라이터 바 입력에 따른 게이지 출력
+#### 2. 슬라이더 바 입력에 따른 게이지 출력
 ![스크린샷 2024-10-14 165637](https://github.com/user-attachments/assets/0b488079-b65e-4c0d-b08e-3e7892eedcc7)
 
 __slider__ - 슬라이더 바 입력 노드
@@ -133,14 +133,20 @@ __gauge__ - 게이지 출력 노드. 결과를 웹 브라우저를 통해 보여
 ![스크린샷 2024-10-14 164917](https://github.com/user-attachments/assets/f15cb8c3-2252-4a64-a8a5-aad648412bba)
 0부터 10까지 색으로 표시
 
-### 결과 확인
+#### 결과 확인
 ![스크린샷 2024-10-14 165904](https://github.com/user-attachments/assets/a83232f9-c66e-4668-9e94-256f4974ecda)
 
 ![스크린샷 2024-10-14 165920](https://github.com/user-attachments/assets/a3ab0b93-b1b5-4b2e-b7d6-b8fd1d8bbe24)
 
 ![스크린샷 2024-10-14 165818](https://github.com/user-attachments/assets/cad4d2fe-7b22-4d9d-ab3c-66e097c28f58)
  
+#### 3. 슬라이더 바에 따른 그래프 출력
+![스크린샷 2024-10-14 170801](https://github.com/user-attachments/assets/c0b1b2a3-3b72-495e-90ab-15bb709315b6)
 
+__chart__ - 그래프 출력 노드
+
+#### 결과 확인
+![스크린샷 2024-10-14 170609](https://github.com/user-attachments/assets/1c2b6d1b-6beb-4c12-a09d-ef093c20f958)
 
 
 # 4. 후기
