@@ -85,6 +85,23 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 
 # 3. 실습
 ## 3.1. DHT11 온습도 센서 제어하기
+#### 회로 연결
+
+
+#### 코드 작성
+--- bash
+import time
+import board
+import adafruit_dht
+dhtDevice = adafruit_dht.DHT11(board.D4)
+temperature_c = dhtDevice.temperature        
+temperature_f = temperature_c * (9 / 5) + 32    
+humidity = dhtDevice.humidity
+print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
+time.sleep(2.0)
+---
+
+#### 결과 확인
 
 
 
