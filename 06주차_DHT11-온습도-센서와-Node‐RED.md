@@ -131,7 +131,6 @@ __slider__ - 슬라이더 바 입력 노드
 __gauge__ - 게이지 출력 노드. 결과를 웹 브라우저를 통해 보여준다. 
 
 ![스크린샷 2024-10-14 164917](https://github.com/user-attachments/assets/f15cb8c3-2252-4a64-a8a5-aad648412bba)
-
 0부터 10까지 색으로 표시
 
 ### 결과 확인
