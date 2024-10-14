@@ -85,7 +85,37 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 ## 3.1. DHT11 온습도 센서 제어하기
 
 
-## 3.2. Node-RED 설치
+## 3.2. Node-RED 기초
+1. Node-RED 설치 후, 프롬포트 창에 _'node-red'_ 입력 -> "Started flows"가 나타나면 성공이다.
+2. Server now running at http://localhost:1880/ 를 통해 Node-RED 환경에 들어갈 수 있다. 
+
+준비가 끝났다면 간단한 실습을 진행해보자. 
+
+### 3.2.1. 기초 실습
+![스크린샷 2024-10-14 163903](https://github.com/user-attachments/assets/8461a66b-dab7-428e-9354-67612ced752f)
+
+* inject - 주입하다
+* timestamp - 시간 정보
+* debug - 사용한다. 데이터를 본다. 
+
+오른쪽 상단 "deploy(배포하기)"를 클릭하면 프로그램이 동작을 시작한다. 
+
+![스크린샷 2024-10-14 164046](https://github.com/user-attachments/assets/9e7c8e3a-cf82-478e-8d4b-0dc890b2bdd4)
+
+타임 스탬프 노드를 더블 클릭하면 편집이 가능하다. 
+
+![스크린샷 2024-10-14 164014](https://github.com/user-attachments/assets/8ee87331-e8d7-4315-b810-afb4cdb09f2b)
+
+### 3.2.2. 실습2
+1. 대쉬보드 설치
+노드 실행 환경에서도 대시보드를 따로 설치할 수 있다. 
+
+* _팔렛트 관리 > 설치 가능한 노드 > "dashboard" 검색_
+
+![스크린샷 2024-06-24 162248](https://github.com/sookite22/SmartDivice_24/assets/162407612/f63cbd8b-693c-4d89-83fe-a00764a87118)
+![스크린샷 2024-06-24 162427](https://github.com/sookite22/SmartDivice_24/assets/162407612/50c95b79-34d3-4c6f-8129-776e2d7a35de)
+![스크린샷 2024-06-24 162521](https://github.com/sookite22/SmartDivice_24/assets/162407612/767ba2e7-52d3-40b2-bc92-6f718993ebdc)
+
 
 
 
