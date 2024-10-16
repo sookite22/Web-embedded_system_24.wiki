@@ -108,12 +108,20 @@ time.sleep(2.0)
 
 
 
-## 3.2. 라즈베리파이5와 Node-RED 연동하기
+## 3.2. 라즈베리파이5와 Node-RED 연동하여 LED On/Off 하기
 다음과 같이 명령어를 입력하면 라즈베리파이 환경에서 node.js와 Node-RED를 설치할 수 있다. 
 
 _bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)_
 
 ![스크린샷 2024-10-14 195721](https://github.com/user-attachments/assets/cb78fc4b-2144-45ad-a4fd-78c1b300937e)
+
+
+
+
+
+
+
+
 
 ## 3.3. Node-RED 기초
 1. Node-RED 설치 후, 프롬포트 창에 _'node-red'_ 입력 -> "Started flows"가 나타나면 성공이다.
