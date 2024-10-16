@@ -113,7 +113,7 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 2. Server now running at http://localhost:1880/ 를 통해 Node-RED 환경에 들어갈 수 있다. 
 
-3.. 대쉬보드 설치
+3. 대쉬보드 설치
 노드 실행 환경에서 대쉬보드를 따로 설치할 수 있다. 
 
 * _팔렛트 관리 > 설치 가능한 노드 > "dashboard" 검색_
@@ -129,10 +129,6 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 준비가 끝났다면 간단한 실습을 진행해보자. 
 
 ### 3.1.1. 슬라이더 바를 통한 게이지 출력
-![스크린샷 2024-10-14 163903](https://github.com/user-attachments/assets/8461a66b-dab7-428e-9354-67612ced752f)
-
-![스크린샷 2024-10-14 164046](https://github.com/user-attachments/assets/9e7c8e3a-cf82-478e-8d4b-0dc890b2bdd4)
-
 ![스크린샷 2024-10-14 165637](https://github.com/user-attachments/assets/0b488079-b65e-4c0d-b08e-3e7892eedcc7)
 
 __slider__ - 슬라이더 바 입력 노드
