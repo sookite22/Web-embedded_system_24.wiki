@@ -144,6 +144,8 @@ print(data)
 
 ![image](https://github.com/sookite22/SmartDivice_24/assets/162407612/ff4c6895-196d-4b20-a24e-4854047ec30d)
 
+![image](https://github.com/user-attachments/assets/d0efbd4b-fb10-4097-a732-323b99c43bda)
+
 * __전압(Voltage)__ 은 전기 회로에서 _전력_ 을 나타낸다. 단위 - 볼트(V)
 * __전류(Current)__ 는 전기 회로를 통해 흐르는 _전자의 흐름_ 을 나타낸다. 단위 - 암페어(Ampere, A)
 * __저항(Resistance)__ 은 전기 회로에서 전류의 흐름을 제한하는 _속성_ 을 나타낸다. 단위 - 옴(Ohm, Ω)
