@@ -86,10 +86,29 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 
 # 3. 실습
 ## 3.1. DHT11 온습도 센서 제어하기
-#### 회로 연결
+1. 라즈베리파이 운영체제 업데이트 및 업그레이드
 
+```bash
+sudo apt-get update 
+sudo apt-get upgrade 
+```
 
-#### 코드 작성
+2. Python 버전 확인("python -V") 후, 2 버전이거나 없으면 python3 , pip 설치
+```bash
+sudo apt-get install python3.8 python3-pip
+```
+이 안되면 다음 명령어 입력
+```bash
+sudo apt install build-essential python-dev python-openssl
+```
+
+3. DHT11 실습 파이썬 코드 라이브러리 설치
+1) git clone https://github.com/adafruit/Adafruit_Python_DHT.git 으로 라이브러리 설치 (홈 디렉터리에 설치)
+2) 설치한 라이브러리 폴더로 이동해서 sudo python setup.py install 명령어 실행
+3) 다시 home 으로 이동해서 sudo apt-get install –y libgpiod-dev 명령어로 libgpiod 설치
+4) sudo pip3 isntall adafruit-circuitpython-dht 명령어로 라이브러리 설치
+5) sudo nano simpletest.py 파일을 생성 후 아래 코드 붙여 넣기
+
 ```bash
 import time
 import board
@@ -101,6 +120,14 @@ humidity = dhtDevice.humidity
 print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temperature_c, humidity))
 time.sleep(2.0)
 ```
+
+6) sudo python3 simpletest.py 으로 실행
+
+
+
+
+#### 회로 연결
+
 
 #### 결과 확인
 
