@@ -87,18 +87,17 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 # 3. 실습
 ## 3.1. DHT11 온습도 센서 제어하기
 #### 회로 연결
-VCC - 1번 핀 (3.3V)
-GND - 6번 핀 (Ground)
-DATA - GPIO4 (7번 핀)
+* VCC - 1번 핀 (3.3V)
+* GND - 6번 핀 (Ground)
+* DATA - GPIO4 (7번 핀)
 
 1. 라즈베리파이 운영체제 업데이트 및 업그레이드
 
-```bash
-sudo apt-get update 
-sudo apt-get upgrade 
-```
+```bash sudo apt-get update ```
+```bash sudo apt-get upgrade```
 
 2. Python 버전 확인("python -V") 후, 2 버전이거나 없으면 python3 , pip 설치
+
 ```bash sudo apt-get install python3.8 python3-pip``` 이 안되면 ```bash sudo apt install build-essential python-dev python-openssl``` 입력
 
 3. DHT11 실습 파이썬 코드 라이브러리 설치
@@ -106,11 +105,11 @@ sudo apt-get upgrade
 
 * 설치한 라이브러리 폴더로 이동 > ```bash sudo python setup.py install``` 실행
 
-* 다시 home 으로 이동하여 ```bash sudo apt-get install –y libgpiod-dev``` 명령어로 libgpiod 설치
+* 다시 home 으로 이동 > ```bash sudo apt-get install –y libgpiod-dev``` 명령어로 libgpiod 설치
 
 * ```bash sudo pip3 isntall adafruit-circuitpython-dht``` 명령어로 라이브러리 설치
 
-* ```bash sudo nano simpletest.py``` 파일 생성 후 다음 코드 붙여 넣기
+* ```bash sudo nano simpletest.py``` 파일 생성 후, 다음 코드 입력
 
 ```bash
 import time
