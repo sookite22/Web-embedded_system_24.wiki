@@ -103,34 +103,17 @@ time.sleep(2.0)
 
 #### 결과 확인
 
-## 3.1. Node-RED 기초
+## 3.1. Node-RED 기초 실습
 다음과 같이 명령어를 입력하면 라즈베리파이 환경에서 최신 버전의 node.js와 Node-RED를 설치할 수 있다. 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)"
 ```
 
 1. Node-RED 설치 후, 프롬포트 창에 _'node-red'_ 입력 -> "Started flows"가 나타나면 성공이다.
+
 2. Server now running at http://localhost:1880/ 를 통해 Node-RED 환경에 들어갈 수 있다. 
 
-준비가 끝났다면 간단한 실습을 진행해보자. 
-
-### 3.2.1. 기초
-![스크린샷 2024-10-14 163903](https://github.com/user-attachments/assets/8461a66b-dab7-428e-9354-67612ced752f)
-
-* inject - 주입하다
-* timestamp - 시간 정보
-* debug - 사용한다. 데이터를 본다. 
-
-오른쪽 상단 "deploy(배포하기)"를 클릭하면 프로그램이 동작을 시작한다. 
-
-![스크린샷 2024-10-14 164046](https://github.com/user-attachments/assets/9e7c8e3a-cf82-478e-8d4b-0dc890b2bdd4)
-
-타임 스탬프 노드를 더블 클릭하면 편집이 가능하다. 
-
-![스크린샷 2024-10-14 164014](https://github.com/user-attachments/assets/8ee87331-e8d7-4315-b810-afb4cdb09f2b)
-
-### 3.2.2. 기초 실습
-#### 1. 대쉬보드 설치
+3.. 대쉬보드 설치
 노드 실행 환경에서 대쉬보드를 따로 설치할 수 있다. 
 
 * _팔렛트 관리 > 설치 가능한 노드 > "dashboard" 검색_
@@ -143,10 +126,18 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
  
 ![스크린샷 2024-10-14 164412](https://github.com/user-attachments/assets/04b41379-899a-4b2c-af33-0c4d53f7fc25)
 
-#### 2. 슬라이더 바 입력에 따른 게이지 출력
+준비가 끝났다면 간단한 실습을 진행해보자. 
+
+### 3.1.1. 슬라이더 바를 통한 게이지 출력
+![스크린샷 2024-10-14 163903](https://github.com/user-attachments/assets/8461a66b-dab7-428e-9354-67612ced752f)
+
+![스크린샷 2024-10-14 164046](https://github.com/user-attachments/assets/9e7c8e3a-cf82-478e-8d4b-0dc890b2bdd4)
+
 ![스크린샷 2024-10-14 165637](https://github.com/user-attachments/assets/0b488079-b65e-4c0d-b08e-3e7892eedcc7)
 
 __slider__ - 슬라이더 바 입력 노드
+
+* 노드를 더블 클릭하면 편집이 가능하다. 
 
 ![스크린샷 2024-10-14 164743](https://github.com/user-attachments/assets/f85655a9-ed21-4efa-821c-7b02d04942f8)
 0부터 10까지 1씩 증가
@@ -155,6 +146,8 @@ __gauge__ - 게이지 출력 노드. 결과를 웹 브라우저를 통해 보여
 
 ![스크린샷 2024-10-14 164917](https://github.com/user-attachments/assets/f15cb8c3-2252-4a64-a8a5-aad648412bba)
 0부터 10까지 색으로 표시
+
+* 오른쪽 상단 "deploy(배포하기)"를 클릭하면 프로그램이 동작을 시작한다. 
 
 #### 결과 확인
 ![스크린샷 2024-10-14 165904](https://github.com/user-attachments/assets/a83232f9-c66e-4668-9e94-256f4974ecda)
