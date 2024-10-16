@@ -94,6 +94,7 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 1. 라즈베리파이 운영체제 업데이트 및 업그레이드
 
 ```bash sudo apt-get update ```
+
 ```bash sudo apt-get upgrade```
 
 2. Python 버전 확인("python -V") 후, 2 버전이거나 없으면 python3 , pip 설치
