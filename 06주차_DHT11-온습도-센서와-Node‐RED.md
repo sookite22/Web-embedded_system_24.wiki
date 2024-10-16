@@ -86,6 +86,11 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 
 # 3. 실습
 ## 3.1. DHT11 온습도 센서 제어하기
+#### 회로 연결
+VCC - 1번 핀 (3.3V)
+GND - 6번 핀 (Ground)
+DATA - GPIO4 (7번 핀)
+
 1. 라즈베리파이 운영체제 업데이트 및 업그레이드
 
 ```bash
@@ -122,14 +127,32 @@ time.sleep(2.0)
 ```
 
 6) sudo python3 simpletest.py 으로 실행
+- DHT11 센서를 감지 오류와 adafruit-circuitpython-dht 패키지 설치 오류 발생!
+
+#### 오류 해결 - 가상환경 구축
+* 가상환경 사용 시 시스템 전체에 영향을 주지 않고 독립적인 환경 구현이 가능하다. 
+
+```bash
+python3 -m venv ~/myenv  # 가상환경 생성
+```
+```bash
+source ~/myenv/bin/activate # 가상환경 활성화
+```
+
+가상 환경 내에 라이브러리 설치
+```bash
+pip install adafruit-circuitpython-dht 
+```
+```bash
+pip show adafruit-circuitpython-dht # 설치 확인
+```
+
+실행
+```bash
+python /home/pi/CODE/gpio_6_temp.py
+```
 
 
-
-
-#### 회로 연결
-VCC - 1번 핀 (3.3V)
-GND - 6번 핀 (Ground)
-DATA - GPIO4 (7번 핀)
 
 #### 결과 확인
 ![스크린샷 2024-10-16 153732](https://github.com/user-attachments/assets/929117a8-92f0-4ae0-9940-8712a5fee94c)
