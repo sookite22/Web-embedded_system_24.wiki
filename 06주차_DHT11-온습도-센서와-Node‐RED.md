@@ -3,9 +3,10 @@
 * Node-RED
   * Node-RED 구성 요소
 * 실습
-  * 라즈베리파이5와 Node-RED 연동
-    * DHT11 온습도 센서 제어하기
-  * Node-RED 기초 실습
+  * DHT11 온습도 센서 제어하기
+  * 라즈베리파이5 Node-RED 연동과 기초 실습
+    * 슬라이더 바를 통한 게이지와 그래프 출력
+  * Node-RED에서 LED On/Off 하기
 * 후기
 
 # 1. DHT11 온습도 센서란?
@@ -103,7 +104,13 @@ time.sleep(2.0)
 
 #### 결과 확인
 
-## 3.1. Node-RED 기초 실습
+
+
+
+
+
+
+## 3.2. 라즈베리파이5 Node-RED 연동과 기초 실습
 다음과 같이 명령어를 입력하면 라즈베리파이 환경에서 최신 버전의 node.js와 Node-RED를 설치할 수 있다. 
 ```bash
 bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)"
@@ -128,7 +135,8 @@ bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/mast
 
 준비가 끝났다면 간단한 실습을 진행해보자. 
 
-### 3.1.1. 슬라이더 바를 통한 게이지 출력
+### 3.1.1. 슬라이더 바를 통한 게이지와 그래프 출력
+#### 1) 게이지 출력
 ![스크린샷 2024-10-14 165637](https://github.com/user-attachments/assets/0b488079-b65e-4c0d-b08e-3e7892eedcc7)
 
 __slider__ - 슬라이더 바 입력 노드
@@ -153,7 +161,7 @@ __gauge__ - 게이지 출력 노드. 결과를 웹 브라우저를 통해 보여
 
 ![스크린샷 2024-10-14 165818](https://github.com/user-attachments/assets/cad4d2fe-7b22-4d9d-ab3c-66e097c28f58)
  
-#### 3. 슬라이더 바에 따른 그래프 출력
+#### 2) 그래프 출력
 ![스크린샷 2024-10-14 170801](https://github.com/user-attachments/assets/c0b1b2a3-3b72-495e-90ab-15bb709315b6)
 
 __chart__ - 그래프 출력 노드
@@ -173,7 +181,6 @@ __chart__ - 그래프 출력 노드
 3. output 노드의 GPIO 핀을 알맞게 설정한다. 
 
 ![스크린샷 2024-10-16 133954](https://github.com/user-attachments/assets/d320e3d8-8d5d-4bb0-b021-2e84a08050c9)
-
 
 #### 결과 확인
 https://github.com/user-attachments/assets/0ead69cd-c286-46c4-899b-0cecd3f1ca6d
