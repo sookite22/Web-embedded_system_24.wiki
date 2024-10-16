@@ -103,34 +103,10 @@ time.sleep(2.0)
 
 #### 결과 확인
 
-
-
-
-
-
-## 3.2. 라즈베리파이5와 Node-RED 연동하여 LED On/Off 하기
+## 3.1. Node-RED 기초
 다음과 같이 명령어를 입력하면 라즈베리파이 환경에서 최신 버전의 node.js와 Node-RED를 설치할 수 있다. 
+* "bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)"
 
-* _bash <(curl -sL https://raw.githubusercontent.com/node-red/linux-installers/master/deb/update-nodejs-and-nodered)_
-
-
-1. Node-RED 환경에 들어가서 다음과 같이 구성한다. 
-
-![스크린샷 2024-10-16 133512](https://github.com/user-attachments/assets/c5a0d367-0554-4197-98e9-6d40a0e4b8b2)
-
-2. inject 노드의 타입을 boolean으로 설정하여 각각 true와 false를 입력한다. 
-
-![스크린샷 2024-10-16 133729](https://github.com/user-attachments/assets/c6d2ddee-632f-4bd7-9231-4e2fc38e3c56)
-
-3. output 노드의 GPIO 핀을 알맞게 설정한다. 
-
-![스크린샷 2024-10-16 133954](https://github.com/user-attachments/assets/d320e3d8-8d5d-4bb0-b021-2e84a08050c9)
-
-
-#### 결과 확인
-https://github.com/user-attachments/assets/0ead69cd-c286-46c4-899b-0cecd3f1ca6d
-
-## 3.3. Node-RED 기초
 1. Node-RED 설치 후, 프롬포트 창에 _'node-red'_ 입력 -> "Started flows"가 나타나면 성공이다.
 2. Server now running at http://localhost:1880/ 를 통해 Node-RED 환경에 들어갈 수 있다. 
 
@@ -192,6 +168,23 @@ __chart__ - 그래프 출력 노드
 
 #### 결과 확인
 ![스크린샷 2024-10-14 170609](https://github.com/user-attachments/assets/1c2b6d1b-6beb-4c12-a09d-ef093c20f958)
+
+## 3.2. Node-RED에서 LED On/Off 하기
+1. Node-RED 환경에 들어가서 다음과 같이 구성한다. 
+
+![스크린샷 2024-10-16 133512](https://github.com/user-attachments/assets/c5a0d367-0554-4197-98e9-6d40a0e4b8b2)
+
+2. inject 노드의 타입을 boolean으로 설정하여 각각 true와 false를 입력한다. 
+
+![스크린샷 2024-10-16 133729](https://github.com/user-attachments/assets/c6d2ddee-632f-4bd7-9231-4e2fc38e3c56)
+
+3. output 노드의 GPIO 핀을 알맞게 설정한다. 
+
+![스크린샷 2024-10-16 133954](https://github.com/user-attachments/assets/d320e3d8-8d5d-4bb0-b021-2e84a08050c9)
+
+
+#### 결과 확인
+https://github.com/user-attachments/assets/0ead69cd-c286-46c4-899b-0cecd3f1ca6d
 
 # 4. 후기
  
