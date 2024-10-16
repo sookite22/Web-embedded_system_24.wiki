@@ -52,7 +52,7 @@ Node-RED는 Node.js로 작성되어 있어, _Node.js 생태계의 패키지_ 를
 ### 기본 사용법
 1. 브라우저에서 _http://localhost:1880_ 에 접속하여 편집기를 사용한다. 
 2. 편집기에서 노드를 _드래그 앤 드롭_ 하여 배치하고, 연결선을 그어 _플로우를 구성_ 한다. 
-3. 노드의 __속성__ 을 설정하고, 필요에 따라 JavaScript 코드를 작성하여 기능을 __정의__ 한다. 
+3. 노드의 __속성__ 을 설정하고, 필요에 따라 JavaScript 코드를 작성하여 기능을 정의 한다. 
 
 ### 활용 사례
 * __IoT 솔루션:__ 센서 데이터 수집 및 처리, 디바이스 제어
@@ -67,7 +67,7 @@ Node-RED의 기본 구성 요소로, 각각 _특정 기능_ 을 수행한다. �
 입력 노드 (Input Nodes), 출력 노드 (Output Nodes), 기능 노드 (Function Nodes), 소셜 노드 (Social Nodes), 저장소 노드 (Storage Nodes), 네트워크 노드 (Network Nodes)가 있다. 
 
 2. __플로우(Flows):__
-노드들이 연결된 _경로_ 로, 데이터가 흐르는 방향을 정의한다. 플로우는 __JSON__ 형태로 저장되며, 쉽게 내보내기 및 가져오기를 할 수 있다. 이를 통해 복잡한 작업을 시각적으로 설계하고 관리할 수 있다. 
+노드들이 연결된 _경로_ 로, 데이터가 흐르는 방향을 정의한다. 플로우는 _JSON_ 형태로 저장되며, 쉽게 내보내기 및 가져오기를 할 수 있다. 이를 통해 복잡한 작업을 시각적으로 설계하고 관리할 수 있다. 
 
 3. __편집기(Editor):__
 Node-RED의 웹 기반 _사용자 인터페이스_ 로, 노드를 배치하고 플로우를 설계하는 데 사용된다. 브라우저로 접속할 수 있으며 편집기를 통해 노드의 속성을 설정하고, 디버깅 메시지를 확인할 수 있다. 
@@ -99,20 +99,18 @@ sudo apt-get upgrade
 ```
 
 2. Python 버전 확인("python -V") 후, 2 버전이거나 없으면 python3 , pip 설치
-```bash
-sudo apt-get install python3.8 python3-pip
-```
-이 안되면 다음 명령어 입력
-```bash
-sudo apt install build-essential python-dev python-openssl
-```
+```bash sudo apt-get install python3.8 python3-pip``` 이 안되면 ```bash sudo apt install build-essential python-dev python-openssl``` 입력
 
 3. DHT11 실습 파이썬 코드 라이브러리 설치
-1) git clone https://github.com/adafruit/Adafruit_Python_DHT.git 으로 라이브러리 설치 (홈 디렉터리에 설치)
-2) 설치한 라이브러리 폴더로 이동해서 sudo python setup.py install 명령어 실행
-3) 다시 home 으로 이동해서 sudo apt-get install –y libgpiod-dev 명령어로 libgpiod 설치
-4) sudo pip3 isntall adafruit-circuitpython-dht 명령어로 라이브러리 설치
-5) sudo nano simpletest.py 파일을 생성 후 아래 코드 붙여 넣기
+* ```bash git clone https://github.com/adafruit/Adafruit_Python_DHT.git``` 으로 라이브러리 설치 (홈 디렉터리에 설치)
+
+* 설치한 라이브러리 폴더로 이동 > ```bash sudo python setup.py install``` 실행
+
+* 다시 home 으로 이동하여 ```bash sudo apt-get install –y libgpiod-dev``` 명령어로 libgpiod 설치
+
+* ```bash sudo pip3 isntall adafruit-circuitpython-dht``` 명령어로 라이브러리 설치
+
+* ```bash sudo nano simpletest.py``` 파일 생성 후 다음 코드 붙여 넣기
 
 ```bash
 import time
@@ -126,7 +124,7 @@ print("Temp: {:.1f} F / {:.1f} C    Humidity: {}% ".format(temperature_f, temper
 time.sleep(2.0)
 ```
 
-6) sudo python3 simpletest.py 으로 실행
+3-6. sudo python3 simpletest.py 으로 실행
 - DHT11 센서를 감지 오류와 adafruit-circuitpython-dht 패키지 설치 오류 발생!
 
 #### 오류 해결 - 가상환경 구축
