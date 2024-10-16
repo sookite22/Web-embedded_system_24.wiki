@@ -127,15 +127,12 @@ time.sleep(2.0)
 
 
 #### 회로 연결
-
+VCC - 1번 핀 (3.3V)
+GND - 6번 핀 (Ground)
+DATA - GPIO4 (7번 핀)
 
 #### 결과 확인
-
-
-
-
-
-
+![스크린샷 2024-10-16 153732](https://github.com/user-attachments/assets/929117a8-92f0-4ae0-9940-8712a5fee94c)
 
 ## 3.2. 라즈베리파이5 Node-RED 연동과 기초 실습
 다음과 같이 명령어를 입력하면 라즈베리파이 환경에서 최신 버전의 node.js와 Node-RED를 설치할 수 있다. 
