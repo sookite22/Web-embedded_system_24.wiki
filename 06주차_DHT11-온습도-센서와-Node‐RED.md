@@ -152,10 +152,10 @@ pip show adafruit-circuitpython-dht # 설치 확인
 python /home/pi/CODE/gpio_6_temp.py
 ```
 
-
-
 #### 결과 확인
 ![스크린샷 2024-10-16 153732](https://github.com/user-attachments/assets/929117a8-92f0-4ae0-9940-8712a5fee94c)
+
+--------------------------------------------------
 
 ## 3.2. 라즈베리파이5 Node-RED 연동과 기초 실습
 다음과 같이 명령어를 입력하면 라즈베리파이 환경에서 최신 버전의 node.js와 Node-RED를 설치할 수 있다. 
