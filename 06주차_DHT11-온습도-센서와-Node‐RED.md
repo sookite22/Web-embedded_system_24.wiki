@@ -89,7 +89,7 @@ Node-RED의 _백엔드_ 부분으로, Node.js 기반에서 동작한다. 플로�
 
 
 #### 코드 작성
---- bash
+---bash
 import time
 import board
 import adafruit_dht
