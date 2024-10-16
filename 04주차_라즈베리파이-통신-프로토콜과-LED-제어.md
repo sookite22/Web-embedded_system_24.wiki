@@ -143,7 +143,6 @@ print(data)
 > > _V = I * R_
 
 ![image](https://github.com/sookite22/SmartDivice_24/assets/162407612/ff4c6895-196d-4b20-a24e-4854047ec30d)
-
 ![image](https://github.com/user-attachments/assets/d0efbd4b-fb10-4097-a732-323b99c43bda)
 
 * __전압(Voltage)__ 은 전기 회로에서 _전력_ 을 나타낸다. 단위 - 볼트(V)
