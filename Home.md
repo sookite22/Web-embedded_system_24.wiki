@@ -5,4 +5,5 @@
 * [03주차_라즈베리파이 원격 접속하기](https://github.com/sookite22/Web-embedded_system_24/wiki/03%EC%A3%BC%EC%B0%A8_%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%EC%9B%90%EA%B2%A9-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
 * [04주차_라즈베리파이 통신 프로토콜과 LED 제어](https://github.com/sookite22/Web-embedded_system_24/wiki/04%EC%A3%BC%EC%B0%A8_%EB%9D%BC%EC%A6%88%EB%B2%A0%EB%A6%AC%ED%8C%8C%EC%9D%B4-%ED%86%B5%EC%8B%A0-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C%EA%B3%BC-LED-%EC%A0%9C%EC%96%B4)
 * [06주차_Node-RED 연동과 DHT11 온습도 센서](https://github.com/sookite22/Web-embedded_system_24/wiki/06%EC%A3%BC%EC%B0%A8_Node%E2%80%90RED-%EC%97%B0%EB%8F%99%EA%B3%BC-DHT11-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%84%BC%EC%84%9C)
-* [07주차_]()
+* [07주차_DHT11 온습도 센서 제어]()
+* [08주차_DHT11 온습도 센서 제어와 DB]()
