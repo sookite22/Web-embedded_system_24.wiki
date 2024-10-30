@@ -11,7 +11,7 @@
 ## 2.1. mysql 실행하기
 
 1. Maria DB 설치
-```sudo apt-get install maridadb-server```
+```sudo apt-get install mariadadb-server```
 
 2. mysql 시비스 시작
 ```sudo service mysql start```
