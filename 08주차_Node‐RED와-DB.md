@@ -1,7 +1,8 @@
 # 목차
 * DB
 * 실습
-  * 
+  * mysql 실행
+  * DB 생성과 로그인 유저 생성 및 권한 부여
 * 후기
 
 # 1. DB
@@ -62,24 +63,16 @@ grant all privileges on raspi_dht11.* to '[RASPI_USER]'@'%';
 
 ![스크린샷 2024-10-30 215433](https://github.com/user-attachments/assets/9f867ffa-709e-47bc-b2f6-aa2f4eaf4ac6)
 
+## 2.3. Node-RED DHT11 제어 데이터를 DB로 전송하기
+1. Manage Palette > "node-red-node-mysql" 설치
 
+![스크린샷 2024-10-30 220846](https://github.com/user-attachments/assets/bb2c5289-94f4-4974-979b-2d3dc8fe56d3)
 
+2. mysql 노드를 다음과 같이 설정한다. 
 
+![스크린샷 2024-10-30 221408](https://github.com/user-attachments/assets/2f5d878d-153d-4598-bbf6-b89d3cc29efc)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+3. 
 
 # 후기
  
