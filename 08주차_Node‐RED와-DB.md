@@ -72,7 +72,22 @@ grant all privileges on raspi_dht11.* to '[RASPI_USER]'@'%';
 
 ![스크린샷 2024-10-30 221408](https://github.com/user-attachments/assets/2f5d878d-153d-4598-bbf6-b89d3cc29efc)
 
-3. 
+3. function 노드를 연결한 후, 다음 코드를 입력한다. 
+Function 노드에서 MySQL로 데이터를 전달하기 위해 데이터를 SQL 쿼리 형식으로 변환해야 한다. 
+
+```bash
+var temperature_c = msg.payload.temperature;
+var temperature_f = temperature_c * (9 / 5) + 32;
+var humidity = msg.payload.humidity;
+
+// SQL 쿼리와 바인딩할 데이터 준비
+msg.topic = "INSERT INTO coolect_data (sensor, collect_time, temp_c, temp_f, humidity) VALUES (?, NOW(), ?, ?, ?)";
+msg.payload = ['DHT22', temperature_c, temperature_f, humidity];
+
+return msg;
+```
+
+4. ```SELECT * FROM coolect_data;```를 통해 MySQL에서 아래 쿼리로 데이터가 들어왔는지 확인할 수 있다. 
 
 # 후기
  
