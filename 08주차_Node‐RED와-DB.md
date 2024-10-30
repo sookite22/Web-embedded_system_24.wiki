@@ -96,6 +96,8 @@ msg.payload = ['DHT22', temperature_c, temperature_f, humidity];
 return msg;
 ```
 
+![스크린샷 2024-10-30 235623](https://github.com/user-attachments/assets/d6253c3a-2cac-43c4-ba27-536672a485bf)
+
 4. ```SELECT * FROM coolect_data;```를 통해 MySQL에서 아래 쿼리로 데이터가 들어왔는지 확인할 수 있다. 
 
 # 후기
