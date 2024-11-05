@@ -28,10 +28,13 @@ sudo apt-get install fswebcam
 v4l2-ctl --list-devices
 ```
 
-#### 결과 확인
+![스크린샷 2024-11-06 004322](https://github.com/user-attachments/assets/8982469a-d68e-4fd3-ad87-a44d92cd861b)
 
 ## 2.2. Node-RED 구성하기
-1. 노드를 다운받는다. 
+1. Manage palette > "node-red-contrib-image-output", "node-red-contrib-usbcamera", "node-red-base64"노드 설치
+
+![스크린샷 2024-11-06 005104](https://github.com/user-attachments/assets/af140be1-7e69-4585-97f2-f7932f75a0eb)
+![스크린샷 2024-11-06 005736](https://github.com/user-attachments/assets/a2d51b6f-0fdc-4c84-a235-6099bc725966)
 
 2. 다음과 같이 노드를 구성한다. 
 
