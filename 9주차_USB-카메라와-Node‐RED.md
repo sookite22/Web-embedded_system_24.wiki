@@ -69,8 +69,7 @@ HTML로 변경 후, 다음 코드를 입력한다.
 ![스크린샷 2024-11-06 015717](https://github.com/user-attachments/assets/022521ac-dac3-4df7-b11b-afa580d9580d)
 
 * 모바일로도 결과를 확인할 수 있다. 
-
-![스크린샷 2024-11-06 021655](https://github.com/user-attachments/assets/a0b5577c-aa04-419a-ae04-c65915805480)
+![스크린샷 2024-11-06 021655](https://github.com/user-attachments/assets/4ad6a282-e0c4-4ad2-8824-06d72cf934c4)
 
 # 3. 후기
  
