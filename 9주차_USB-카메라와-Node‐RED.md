@@ -13,7 +13,14 @@
 #### 회로 연결
 ![KakaoTalk_20241106_001623691](https://github.com/user-attachments/assets/96eb5c4b-2d93-4102-b3b0-d4c6c3867504)
 
-1. 소프트웨어 설치
+1. 라즈베리파이 업데이트
+```sudo apt-get update```
+
+2. USB 카메라로 사진을 찍기 위한 소프트웨어인 fswebcam을 설치한다. 
+```sudo apt-get install fswebcam```
+
+3. 다음 명령어를 통해 연결된 USB 카메라의 장치 번호를 확인할 수 있다. 
+```v4l2-ctl --list-devices```
 
 #### 결과 확인
 
