@@ -37,6 +37,7 @@ v4l2-ctl --list-devices
 ![스크린샷 2024-11-06 005736](https://github.com/user-attachments/assets/a2d51b6f-0fdc-4c84-a235-6099bc725966)
 
 2. 다음과 같이 노드를 구성한다. 
+![스크린샷 2024-11-06 013511](https://github.com/user-attachments/assets/3b6e7e04-3a4f-43c3-876d-13c4278d7270)
 
 #### 대시보드 설정
 * usbcamera 노드 설정
@@ -65,6 +66,7 @@ HTML로 변경 후, 다음 코드를 입력한다.
 ![스크린샷 2024-11-06 013027](https://github.com/user-attachments/assets/b80e3858-ec0a-4433-9edd-1aa5c4fc1ba4)
 
 #### 결과 확인
+![스크린샷 2024-11-06 015717](https://github.com/user-attachments/assets/022521ac-dac3-4df7-b11b-afa580d9580d)
 
 # 3. 후기
  
