@@ -39,12 +39,23 @@ v4l2-ctl --list-devices
 2. 다음과 같이 노드를 구성한다. 
 
 #### 대시보드 설정
+* usbcamera 노드 설정
 ![스크린샷 2024-11-06 011432](https://github.com/user-attachments/assets/ef025fd5-a956-4cc2-b5c8-bcc45a8f9f1f)
-> usbcamera 노드 설정
 
+* image preview 노드 설정
 ![스크린샷 2024-11-06 011547](https://github.com/user-attachments/assets/5344d5de-9c0d-4700-a249-f09de5058f30)
-> image preview 노드 설정
 
+* base64 노드 설정
+![스크린샷 2024-11-06 011900](https://github.com/user-attachments/assets/b3145754-a91b-451b-bb09-d6bac6c6dcb9)
+
+* template 노드 설정
+다음 코드를 입력한다. 
+
+```bash 
+<img src="data:image/jpeg;base64,{{payload}}" alt="Image" style="max-width: 100%;">
+```
+
+![스크린샷 2024-11-06 012505](https://github.com/user-attachments/assets/0efae7e0-bbaf-4df6-9d5c-71b507c6b222)
 
 
 
