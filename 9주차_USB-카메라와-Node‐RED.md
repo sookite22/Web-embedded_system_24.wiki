@@ -31,12 +31,21 @@ v4l2-ctl --list-devices
 ![스크린샷 2024-11-06 004322](https://github.com/user-attachments/assets/8982469a-d68e-4fd3-ad87-a44d92cd861b)
 
 ## 2.2. Node-RED 구성하기
-1. Manage palette > "node-red-contrib-image-output", "node-red-contrib-usbcamera", "node-red-base64"노드 설치
+1. Manage palette > "node-red-contrib-image-output", "node-red-contrib-usbcamera", "node-red-base64" 노드 설치
 
 ![스크린샷 2024-11-06 005104](https://github.com/user-attachments/assets/af140be1-7e69-4585-97f2-f7932f75a0eb)
 ![스크린샷 2024-11-06 005736](https://github.com/user-attachments/assets/a2d51b6f-0fdc-4c84-a235-6099bc725966)
 
 2. 다음과 같이 노드를 구성한다. 
+
+#### 대시보드 설정
+![스크린샷 2024-11-06 011432](https://github.com/user-attachments/assets/ef025fd5-a956-4cc2-b5c8-bcc45a8f9f1f)
+> usbcamera 노드 설정
+
+![스크린샷 2024-11-06 011547](https://github.com/user-attachments/assets/5344d5de-9c0d-4700-a249-f09de5058f30)
+> image preview 노드 설정
+
+
 
 
 #### 결과 확인
