@@ -7,4 +7,4 @@
 * [06주차_DHT11 온습도 센서와 Node‐RED 연동을 통한 LED 제어](https://github.com/sookite22/Web-embedded_system_24/wiki/06%EC%A3%BC%EC%B0%A8_DHT11-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%84%BC%EC%84%9C%EC%99%80-Node%E2%80%90RED-%EC%97%B0%EB%8F%99%EC%9D%84-%ED%86%B5%ED%95%9C-LED-%EC%A0%9C%EC%96%B4)
 * [07주차_Node‐RED 환경에서의 DHT11 온습도 센서 제어](https://github.com/sookite22/Web-embedded_system_24/wiki/07%EC%A3%BC%EC%B0%A8_Node%E2%80%90RED-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-DHT11-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%84%BC%EC%84%9C-%EC%A0%9C%EC%96%B4)
 * [08주차_Node-RED와 DB](https://github.com/sookite22/Web-embedded_system_24/wiki/08%EC%A3%BC%EC%B0%A8_Node%E2%80%90RED%EC%99%80-DB)
-* [9주차_USB 카메라와 Node-RED](https://github.com/sookite22/Web-embedded_system_24/wiki/9%EC%A3%BC%EC%B0%A8_USB-%EC%B9%B4%EB%A9%94%EB%9D%BC%EC%99%80-Node%E2%80%90RED)
+* [09주차_USB 카메라와 Node-RED](https://github.com/sookite22/Web-embedded_system_24/wiki/9%EC%A3%BC%EC%B0%A8_USB-%EC%B9%B4%EB%A9%94%EB%9D%BC%EC%99%80-Node%E2%80%90RED)
