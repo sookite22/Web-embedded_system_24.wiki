@@ -8,3 +8,4 @@
 * [07주차_Node‐RED 환경에서의 DHT11 온습도 센서 제어](https://github.com/sookite22/Web-embedded_system_24/wiki/07%EC%A3%BC%EC%B0%A8_Node%E2%80%90RED-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-DHT11-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%84%BC%EC%84%9C-%EC%A0%9C%EC%96%B4)
 * [08주차_Node-RED와 DB](https://github.com/sookite22/Web-embedded_system_24/wiki/08%EC%A3%BC%EC%B0%A8_Node%E2%80%90RED%EC%99%80-DB)
 * [09주차_USB 카메라와 Node-RED, 프로젝트 계획](https://github.com/sookite22/Web-embedded_system_24/wiki/09%EC%A3%BC%EC%B0%A8_USB-%EC%B9%B4%EB%A9%94%EB%9D%BC%EC%99%80-Node%E2%80%90RED,-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+* [10주차_개별 프로젝트 계획](https://github.com/sookite22/Web-embedded_system_24/wiki/10%EC%A3%BC%EC%B0%A8_%EA%B0%9C%EB%B3%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D)
