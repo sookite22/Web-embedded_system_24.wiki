@@ -16,13 +16,13 @@
 ## 1.2. AIoT 스마트 라이프
 샤프는 스마트 라이프를 달성하기 위한 3가지 방법을 제시했다. 
 
-1. 장비의 AIoT화 (Make Devices AIoT Ready)
+1. __장비의 AIoT화 (Make Devices AIoT Ready):__
 기존의 가전제품을 스마트 디바이스로 업그레이드하여 AI와 IoT 기술을 통합한다. 사용자 맞춤형 제어 기능을 제공할 수 있다. 
 
-2. AIoT 서비스의 확장 (Expand AIoT Service)
+2. __AIoT 서비스의 확장 (Expand AIoT Service):__
 가전제품에 연결된 데이터를 활용해 다양한 서비스 생태계를 확장한다. 클라우드 기반 데이터 분석 등을 통해 유지 보수 서비스, 에너지 효율 관리 등 추가 기능 제공할 수 있다. 
 
-3. AIoT 플랫폼의 제공 (Provide AIoT Platforms)
+3. __AIoT 플랫폼의 제공 (Provide AIoT Platforms):__
 소비자와 기업이 AIoT 기술을 효과적으로 활용할 수 있는 플랫폼을 제공한다. 
 
 ## 1.3. AIoT 특징
@@ -53,3 +53,4 @@
 
 
 # 후기
+ AIoT 개념과 특징을 기반으로 개별 프로젝트에 적용할 수 있도록 할 예정이다. 
