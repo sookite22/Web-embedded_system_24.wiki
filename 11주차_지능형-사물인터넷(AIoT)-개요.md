@@ -3,7 +3,7 @@
   * 
 * 후기
 
-# 1. AIoT(Artificial Intelligence of Things)란?
+# 1. AIoT란?
 ## 1.1. AIoT(Artificial Intelligence of Things)
 ![스크린샷 2024-11-19 002539](https://github.com/user-attachments/assets/533c9b90-054d-486d-9c41-3f4e85f51e3e)
 
