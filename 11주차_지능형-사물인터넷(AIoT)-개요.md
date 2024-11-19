@@ -49,12 +49,8 @@
 ![스크린샷 2024-11-19 000811](https://github.com/user-attachments/assets/0ae8c5f8-d032-499d-b2a7-d1cd5fb98565)
 ![스크린샷 2024-11-19 001001](https://github.com/user-attachments/assets/a4f2303a-63da-47e1-90cc-04e4e9f950f0)
 
-* Edge Computing: 
-
-
-
-
-
+> 위 기술들은 Edge Computing을 중심으로 서로 연결된다. Edge Computing은 데이터를 실시간으로 처리하여 스마트 장치(예: thermostats, appliances, home robots)와 자율 시스템(예: autonomous vehicles)이 빠르게 반응할 수 있게 한다. Voice AI와 Vision AI는 장치와 사용자가 자연스럽게 상호작용하도록 돕는다. 
+>> 결과적으로 모든 장치는 클라우드 또는 중앙 서버와 통신하면서도, Edge Computing 덕분에 많은 데이터를 로컬에서 처리하여 지능적이고 효율적으로 작동한다. 이 구조는 미래의 AIoT 생태계를 보다 효율적이고 사용자 친화적으로 만들 수 있다. 
 
 # 후기
  AIoT 개념과 특징을 기반으로 개별 프로젝트에 적용할 수 있도록 할 예정이다. 
