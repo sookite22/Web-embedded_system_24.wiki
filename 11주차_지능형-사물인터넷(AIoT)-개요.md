@@ -68,7 +68,7 @@ OpenCV 설치 및 기본 카메라 테스트 코드 작성.
 
 ## 2.1. 하드웨어 설정
 ### 2.2.1. OpenCV 설치 및 카메라 테스트
-#### OpenCV 설치
+##### OpenCV 설치
 ```bash
 sudo apt-get update
 sudo apt-get install python3-opencv
@@ -102,12 +102,12 @@ cv2.destroyAllWindows()
 
 ## 2.2. 소프트웨어 설정
 ### 2.2.1. MariaDB 설정
-#### 1.  MariaDB 설치
+##### 1.  MariaDB 설치
 ```bash
 sudo apt-get install mariadb-server
 ```
 
-#### 2. MariaDB에 접속하여 데이터베이스를 생성하고 필요한 테이블 생성
+##### 2. MariaDB에 접속하여 데이터베이스를 생성하고 필요한 테이블 생성
 
 ```bash
 CREATE DATABASE focus_assistant;
@@ -128,7 +128,7 @@ CREATE TABLE user_status (
 );
 ```
 
-## 2.2.2. OpenCV를 사용하여 카메라로 이미지를 캡처하고 저장하는 기본적인 코드 작성
+### 2.2.2. OpenCV를 사용하여 카메라로 이미지를 캡처하고 저장하는 기본적인 코드 작성
 ```bash
 pip install opencv-python
 ```
