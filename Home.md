@@ -13,5 +13,5 @@
 * [11주차(1)_지능형 사물인터넷(AIoT) 개요](https://github.com/sookite22/Web-embedded_system_24/wiki/11%EC%A3%BC%EC%B0%A8(1)_%EC%A7%80%EB%8A%A5%ED%98%95-%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7(AIoT)-%EA%B0%9C%EC%9A%94) 
 * [11주차(2)_프로젝트 1주차](https://github.com/sookite22/Web-embedded_system_24/wiki/11%EC%A3%BC%EC%B0%A8(2)_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1%EC%A3%BC%EC%B0%A8)
 * [12주차_프로젝트 2주차](https://github.com/sookite22/Web-embedded_system_24/wiki/12%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8)
-* 13주차_프로젝트 3주차
+* [13주차_프로젝트 3주차](https://github.com/sookite22/Web-embedded_system_24/wiki/13%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8)
 * 14주차_프로젝트 4주차
