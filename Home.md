@@ -15,4 +15,4 @@
 * [12주차_프로젝트 2주차](https://github.com/sookite22/Web-embedded_system_24/wiki/12%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8)
 * [13주차_프로젝트 3주차](https://github.com/sookite22/Web-embedded_system_24/wiki/13%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8)
 * [14주차_프로젝트 4주차](https://github.com/sookite22/Web-embedded_system_24/wiki/14%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%A3%BC%EC%B0%A8)
-* 15주차_프로젝트 5주차(최종 예정)
+* [15주차_프로젝트 5주차(최종)](https://github.com/sookite22/Web-embedded_system_24/wiki/15%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-5%EC%A3%BC%EC%B0%A8(%EC%B5%9C%EC%A2%85))
